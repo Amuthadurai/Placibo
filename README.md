@@ -1,2 +1,1 @@
-# Placibo
 Python Test
